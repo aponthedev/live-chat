@@ -1,0 +1,987 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+/* ========================= Css Variables Start ======================== */
+:root {
+  /* Font Family */
+  --heading-font: "Segoe UI";
+  --body-font: "Poppins", sans-serif;
+  /* ========================= Theme Color Start ============================= */
+  /* Base Color */
+  --base-h: 50;
+  --base-s: 88%;
+  --base-l: 65%;
+  --base: var(--base-h) var(--base-s) var(--base-l);
+  --base-d-100: var(--base-h) var(--base-s) calc(var(--base-l) - var(--base-l) * 0.1);
+  --base-d-200: var(--base-h) var(--base-s) calc(var(--base-l) - var(--base-l) * 0.2);
+  --base-d-300: var(--base-h) var(--base-s) calc(var(--base-l) - var(--base-l) * 0.3);
+  --base-d-400: var(--base-h) var(--base-s) calc(var(--base-l) - var(--base-l) * 0.4);
+  --base-d-500: var(--base-h) var(--base-s) calc(var(--base-l) - var(--base-l) * 0.5);
+  --base-d-600: var(--base-h) var(--base-s) calc(var(--base-l) - var(--base-l) * 0.6);
+  --base-d-700: var(--base-h) var(--base-s) calc(var(--base-l) - var(--base-l) * 0.7);
+  --base-d-800: var(--base-h) var(--base-s) calc(var(--base-l) - var(--base-l) * 0.8);
+  --base-d-900: var(--base-h) var(--base-s) calc(var(--base-l) - var(--base-l) * 0.9);
+  --base-d-1000: var(--base-h) var(--base-s) calc(var(--base-l) - var(--base-l) * 1);
+  --base-d-1100: var(--base-h) var(--base-s) calc(var(--base-l) - var(--base-l) * 1.1);
+  --base-d-1200: var(--base-h) var(--base-s) calc(var(--base-l) - var(--base-l) * 1.2);
+  --base-d-1300: var(--base-h) var(--base-s) calc(var(--base-l) - var(--base-l) * 1.3);
+  --base-d-1400: var(--base-h) var(--base-s) calc(var(--base-l) - var(--base-l) * 1.4);
+  --base-d-1500: var(--base-h) var(--base-s) calc(var(--base-l) - var(--base-l) * 1.5);
+  --base-l-100: var(--base-h) calc(var(--base-s)) calc(var(--base-l) + (100% - var(--base-l)) * 0.1);
+  --base-l-200: var(--base-h) calc(var(--base-s)) calc(var(--base-l) + (100% - var(--base-l)) * 0.2);
+  --base-l-300: var(--base-h) calc(var(--base-s)) calc(var(--base-l) + (100% - var(--base-l)) * 0.3);
+  --base-l-400: var(--base-h) calc(var(--base-s)) calc(var(--base-l) + (100% - var(--base-l)) * 0.4);
+  --base-l-500: var(--base-h) calc(var(--base-s)) calc(var(--base-l) + (100% - var(--base-l)) * 0.5);
+  --base-l-600: var(--base-h) calc(var(--base-s)) calc(var(--base-l) + (100% - var(--base-l)) * 0.6);
+  --base-l-700: var(--base-h) calc(var(--base-s)) calc(var(--base-l) + (100% - var(--base-l)) * 0.7);
+  --base-l-800: var(--base-h) calc(var(--base-s)) calc(var(--base-l) + (100% - var(--base-l)) * 0.8);
+  --base-l-900: var(--base-h) calc(var(--base-s)) calc(var(--base-l) + (100% - var(--base-l)) * 0.9);
+  --base-l-1000: var(--base-h) calc(var(--base-s)) calc(var(--base-l) + (100% - var(--base-l)) * 1);
+  --base-l-1100: var(--base-h) calc(var(--base-s)) calc(var(--base-l) + (100% - var(--base-l)) * 1.1);
+  --base-l-1200: var(--base-h) calc(var(--base-s)) calc(var(--base-l) + (100% - var(--base-l)) * 1.2);
+  --base-l-1300: var(--base-h) calc(var(--base-s)) calc(var(--base-l) + (100% - var(--base-l)) * 1.3);
+  --base-l-1400: var(--base-h) calc(var(--base-s)) calc(var(--base-l) + (100% - var(--base-l)) * 1.4);
+  --base-l-1500: var(--base-h) calc(var(--base-s)) calc(var(--base-l) + (100% - var(--base-l)) * 1.5);
+  --base-two-h: 20;
+  --base-two-s: 88%;
+  --base-two-l: 65%;
+  --base-two: var(--base-two-h) var(--base-two-s) var(--base-two-l);
+  --base-two-d-100: var(--base-two-h) var(--base-two-s) calc(var(--base-two-l) - var(--base-two-l) * 0.1);
+  --base-two-d-200: var(--base-two-h) var(--base-two-s) calc(var(--base-two-l) - var(--base-two-l) * 0.2);
+  --base-two-d-300: var(--base-two-h) var(--base-two-s) calc(var(--base-two-l) - var(--base-two-l) * 0.3);
+  --base-two-d-400: var(--base-two-h) var(--base-two-s) calc(var(--base-two-l) - var(--base-two-l) * 0.4);
+  --base-two-d-500: var(--base-two-h) var(--base-two-s) calc(var(--base-two-l) - var(--base-two-l) * 0.5);
+  --base-two-d-600: var(--base-two-h) var(--base-two-s) calc(var(--base-two-l) - var(--base-two-l) * 0.6);
+  --base-two-d-700: var(--base-two-h) var(--base-two-s) calc(var(--base-two-l) - var(--base-two-l) * 0.7);
+  --base-two-d-800: var(--base-two-h) var(--base-two-s) calc(var(--base-two-l) - var(--base-two-l) * 0.8);
+  --base-two-d-900: var(--base-two-h) var(--base-two-s) calc(var(--base-two-l) - var(--base-two-l) * 0.9);
+  --base-two-d-1000: var(--base-two-h) var(--base-two-s) calc(var(--base-two-l) - var(--base-two-l) * 1);
+  --base-two-d-1100: var(--base-two-h) var(--base-two-s) calc(var(--base-two-l) - var(--base-two-l) * 1.1);
+  --base-two-d-1200: var(--base-two-h) var(--base-two-s) calc(var(--base-two-l) - var(--base-two-l) * 1.2);
+  --base-two-d-1300: var(--base-two-h) var(--base-two-s) calc(var(--base-two-l) - var(--base-two-l) * 1.3);
+  --base-two-d-1400: var(--base-two-h) var(--base-two-s) calc(var(--base-two-l) - var(--base-two-l) * 1.4);
+  --base-two-d-1500: var(--base-two-h) var(--base-two-s) calc(var(--base-two-l) - var(--base-two-l) * 1.5);
+  --base-two-l-100: var(--base-two-h) calc(var(--base-two-s)) calc(var(--base-two-l) + (100% - var(--base-two-l)) * 0.1);
+  --base-two-l-200: var(--base-two-h) calc(var(--base-two-s)) calc(var(--base-two-l) + (100% - var(--base-two-l)) * 0.2);
+  --base-two-l-300: var(--base-two-h) calc(var(--base-two-s)) calc(var(--base-two-l) + (100% - var(--base-two-l)) * 0.3);
+  --base-two-l-400: var(--base-two-h) calc(var(--base-two-s)) calc(var(--base-two-l) + (100% - var(--base-two-l)) * 0.4);
+  --base-two-l-500: var(--base-two-h) calc(var(--base-two-s)) calc(var(--base-two-l) + (100% - var(--base-two-l)) * 0.5);
+  --base-two-l-600: var(--base-two-h) calc(var(--base-two-s)) calc(var(--base-two-l) + (100% - var(--base-two-l)) * 0.6);
+  --base-two-l-700: var(--base-two-h) calc(var(--base-two-s)) calc(var(--base-two-l) + (100% - var(--base-two-l)) * 0.7);
+  --base-two-l-800: var(--base-two-h) calc(var(--base-two-s)) calc(var(--base-two-l) + (100% - var(--base-two-l)) * 0.8);
+  --base-two-l-900: var(--base-two-h) calc(var(--base-two-s)) calc(var(--base-two-l) + (100% - var(--base-two-l)) * 0.9);
+  --base-two-l-1000: var(--base-two-h) calc(var(--base-two-s)) calc(var(--base-two-l) + (100% - var(--base-two-l)) * 1);
+  --base-two-l-1100: var(--base-two-h) calc(var(--base-two-s)) calc(var(--base-two-l) + (100% - var(--base-two-l)) * 1.1);
+  --base-two-l-1200: var(--base-two-h) calc(var(--base-two-s)) calc(var(--base-two-l) + (100% - var(--base-two-l)) * 1.2);
+  --base-two-l-1300: var(--base-two-h) calc(var(--base-two-s)) calc(var(--base-two-l) + (100% - var(--base-two-l)) * 1.3);
+  --base-two-l-1400: var(--base-two-h) calc(var(--base-two-s)) calc(var(--base-two-l) + (100% - var(--base-two-l)) * 1.4);
+  --base-two-l-1500: var(--base-two-h) calc(var(--base-two-s)) calc(var(--base-two-l) + (100% - var(--base-two-l)) * 1.5);
+  /* ========================= Theme Color End ============================= */
+  /* ========================= Color Variables Start =========================== */
+  --white-h: 0;
+  --white-s: 0%;
+  --white-l: 100%;
+  --white: var(--white-h) var(--white-s) var(--white-l);
+  --white-d-100: var(--white-h) var(--white-s) calc(var(--white-l) - var(--white-l) * 0.1);
+  --white-d-200: var(--white-h) var(--white-s) calc(var(--white-l) - var(--white-l) * 0.2);
+  --white-d-300: var(--white-h) var(--white-s) calc(var(--white-l) - var(--white-l) * 0.3);
+  --white-d-400: var(--white-h) var(--white-s) calc(var(--white-l) - var(--white-l) * 0.4);
+  --white-d-500: var(--white-h) var(--white-s) calc(var(--white-l) - var(--white-l) * 0.5);
+  --white-d-600: var(--white-h) var(--white-s) calc(var(--white-l) - var(--white-l) * 0.6);
+  --white-d-700: var(--white-h) var(--white-s) calc(var(--white-l) - var(--white-l) * 0.7);
+  --white-d-800: var(--white-h) var(--white-s) calc(var(--white-l) - var(--white-l) * 0.8);
+  --white-d-900: var(--white-h) var(--white-s) calc(var(--white-l) - var(--white-l) * 0.9);
+  --white-d-1000: var(--white-h) var(--white-s) calc(var(--white-l) - var(--white-l) * 1);
+  --white-l-100: var(--white-h) calc(var(--white-s)) calc(var(--white-l) + (100% - var(--white-l)) * 0.1);
+  --white-l-200: var(--white-h) calc(var(--white-s)) calc(var(--white-l) + (100% - var(--white-l)) * 0.2);
+  --white-l-300: var(--white-h) calc(var(--white-s)) calc(var(--white-l) + (100% - var(--white-l)) * 0.3);
+  --white-l-400: var(--white-h) calc(var(--white-s)) calc(var(--white-l) + (100% - var(--white-l)) * 0.4);
+  --white-l-500: var(--white-h) calc(var(--white-s)) calc(var(--white-l) + (100% - var(--white-l)) * 0.5);
+  --white-l-600: var(--white-h) calc(var(--white-s)) calc(var(--white-l) + (100% - var(--white-l)) * 0.6);
+  --white-l-700: var(--white-h) calc(var(--white-s)) calc(var(--white-l) + (100% - var(--white-l)) * 0.7);
+  --white-l-800: var(--white-h) calc(var(--white-s)) calc(var(--white-l) + (100% - var(--white-l)) * 0.8);
+  --white-l-900: var(--white-h) calc(var(--white-s)) calc(var(--white-l) + (100% - var(--white-l)) * 0.9);
+  --white-l-1000: var(--white-h) calc(var(--white-s)) calc(var(--white-l) + (100% - var(--white-l)) * 1);
+  --black-h: 0;
+  --black-s: 0%;
+  --black-l: 0%;
+  --black: var(--black-h) var(--black-s) var(--black-l);
+  --black-d-100: var(--black-h) var(--black-s) calc(var(--black-l) - var(--black-l) * 0.1);
+  --black-d-200: var(--black-h) var(--black-s) calc(var(--black-l) - var(--black-l) * 0.2);
+  --black-d-300: var(--black-h) var(--black-s) calc(var(--black-l) - var(--black-l) * 0.3);
+  --black-d-400: var(--black-h) var(--black-s) calc(var(--black-l) - var(--black-l) * 0.4);
+  --black-d-500: var(--black-h) var(--black-s) calc(var(--black-l) - var(--black-l) * 0.5);
+  --black-d-600: var(--black-h) var(--black-s) calc(var(--black-l) - var(--black-l) * 0.6);
+  --black-d-700: var(--black-h) var(--black-s) calc(var(--black-l) - var(--black-l) * 0.7);
+  --black-d-800: var(--black-h) var(--black-s) calc(var(--black-l) - var(--black-l) * 0.8);
+  --black-d-900: var(--black-h) var(--black-s) calc(var(--black-l) - var(--black-l) * 0.9);
+  --black-d-1000: var(--black-h) var(--black-s) calc(var(--black-l) - var(--black-l) * 1);
+  --black-l-100: var(--black-h) calc(var(--black-s)) calc(var(--black-l) + (100% - var(--black-l)) * 0.1);
+  --black-l-200: var(--black-h) calc(var(--black-s)) calc(var(--black-l) + (100% - var(--black-l)) * 0.2);
+  --black-l-300: var(--black-h) calc(var(--black-s)) calc(var(--black-l) + (100% - var(--black-l)) * 0.3);
+  --black-l-400: var(--black-h) calc(var(--black-s)) calc(var(--black-l) + (100% - var(--black-l)) * 0.4);
+  --black-l-500: var(--black-h) calc(var(--black-s)) calc(var(--black-l) + (100% - var(--black-l)) * 0.5);
+  --black-l-600: var(--black-h) calc(var(--black-s)) calc(var(--black-l) + (100% - var(--black-l)) * 0.6);
+  --black-l-700: var(--black-h) calc(var(--black-s)) calc(var(--black-l) + (100% - var(--black-l)) * 0.7);
+  --black-l-800: var(--black-h) calc(var(--black-s)) calc(var(--black-l) + (100% - var(--black-l)) * 0.8);
+  --black-l-900: var(--black-h) calc(var(--black-s)) calc(var(--black-l) + (100% - var(--black-l)) * 0.9);
+  --black-l-1000: var(--black-h) calc(var(--black-s)) calc(var(--black-l) + (100% - var(--black-l)) * 1);
+  --dark-h: 0;
+  --dark-s: 0%;
+  --dark-l: 0%;
+  --dark: var(--dark-h) var(--dark-s) var(--dark-l);
+  --dark-d-100: var(--dark-h) var(--dark-s) calc(var(--dark-l) - var(--dark-l) * 0.1);
+  --dark-d-200: var(--dark-h) var(--dark-s) calc(var(--dark-l) - var(--dark-l) * 0.2);
+  --dark-d-300: var(--dark-h) var(--dark-s) calc(var(--dark-l) - var(--dark-l) * 0.3);
+  --dark-d-400: var(--dark-h) var(--dark-s) calc(var(--dark-l) - var(--dark-l) * 0.4);
+  --dark-d-500: var(--dark-h) var(--dark-s) calc(var(--dark-l) - var(--dark-l) * 0.5);
+  --dark-d-600: var(--dark-h) var(--dark-s) calc(var(--dark-l) - var(--dark-l) * 0.6);
+  --dark-d-700: var(--dark-h) var(--dark-s) calc(var(--dark-l) - var(--dark-l) * 0.7);
+  --dark-d-800: var(--dark-h) var(--dark-s) calc(var(--dark-l) - var(--dark-l) * 0.8);
+  --dark-d-900: var(--dark-h) var(--dark-s) calc(var(--dark-l) - var(--dark-l) * 0.9);
+  --dark-d-1000: var(--dark-h) var(--dark-s) calc(var(--dark-l) - var(--dark-l) * 1);
+  --dark-l-100: var(--dark-h) calc(var(--dark-s)) calc(var(--dark-l) + (100% - var(--dark-l)) * 0.1);
+  --dark-l-200: var(--dark-h) calc(var(--dark-s)) calc(var(--dark-l) + (100% - var(--dark-l)) * 0.2);
+  --dark-l-300: var(--dark-h) calc(var(--dark-s)) calc(var(--dark-l) + (100% - var(--dark-l)) * 0.3);
+  --dark-l-400: var(--dark-h) calc(var(--dark-s)) calc(var(--dark-l) + (100% - var(--dark-l)) * 0.4);
+  --dark-l-500: var(--dark-h) calc(var(--dark-s)) calc(var(--dark-l) + (100% - var(--dark-l)) * 0.5);
+  --dark-l-600: var(--dark-h) calc(var(--dark-s)) calc(var(--dark-l) + (100% - var(--dark-l)) * 0.6);
+  --dark-l-700: var(--dark-h) calc(var(--dark-s)) calc(var(--dark-l) + (100% - var(--dark-l)) * 0.7);
+  --dark-l-800: var(--dark-h) calc(var(--dark-s)) calc(var(--dark-l) + (100% - var(--dark-l)) * 0.8);
+  --dark-l-900: var(--dark-h) calc(var(--dark-s)) calc(var(--dark-l) + (100% - var(--dark-l)) * 0.9);
+  --dark-l-1000: var(--dark-h) calc(var(--dark-s)) calc(var(--dark-l) + (100% - var(--dark-l)) * 1);
+  --body-color: 218 4% 41%;
+  --heading-color: 52 45% 6%;
+  --border-color: 0 0% 93%;
+  --body-bg: 0 0% 100%;
+  --section-bg-h: 240;
+  --section-bg-s: 8%;
+  --section-bg-l: 97%;
+  --section-bg: var(--section-bg-h) var(--section-bg-s) var(--section-bg-l);
+  --section-bg-d-100: var(--section-bg-h) var(--section-bg-s) calc(var(--section-bg-l) - var(--section-bg-l) * 0.1);
+  --section-bg-d-200: var(--section-bg-h) var(--section-bg-s) calc(var(--section-bg-l) - var(--section-bg-l) * 0.2);
+  --section-bg-d-300: var(--section-bg-h) var(--section-bg-s) calc(var(--section-bg-l) - var(--section-bg-l) * 0.3);
+  --section-bg-d-400: var(--section-bg-h) var(--section-bg-s) calc(var(--section-bg-l) - var(--section-bg-l) * 0.4);
+  --section-bg-d-500: var(--section-bg-h) var(--section-bg-s) calc(var(--section-bg-l) - var(--section-bg-l) * 0.5);
+  --section-bg-d-600: var(--section-bg-h) var(--section-bg-s) calc(var(--section-bg-l) - var(--section-bg-l) * 0.6);
+  --section-bg-d-700: var(--section-bg-h) var(--section-bg-s) calc(var(--section-bg-l) - var(--section-bg-l) * 0.7);
+  --section-bg-d-800: var(--section-bg-h) var(--section-bg-s) calc(var(--section-bg-l) - var(--section-bg-l) * 0.8);
+  --section-bg-d-900: var(--section-bg-h) var(--section-bg-s) calc(var(--section-bg-l) - var(--section-bg-l) * 0.9);
+  --section-bg-d-1000: var(--section-bg-h) var(--section-bg-s) calc(var(--section-bg-l) - var(--section-bg-l) * 1);
+  --section-bg-l-100: var(--section-bg-h) calc(var(--section-bg-s)) calc(var(--section-bg-l) + (100% - var(--section-bg-l)) * 0.1);
+  --section-bg-l-200: var(--section-bg-h) calc(var(--section-bg-s)) calc(var(--section-bg-l) + (100% - var(--section-bg-l)) * 0.2);
+  --section-bg-l-300: var(--section-bg-h) calc(var(--section-bg-s)) calc(var(--section-bg-l) + (100% - var(--section-bg-l)) * 0.3);
+  --section-bg-l-400: var(--section-bg-h) calc(var(--section-bg-s)) calc(var(--section-bg-l) + (100% - var(--section-bg-l)) * 0.4);
+  --section-bg-l-500: var(--section-bg-h) calc(var(--section-bg-s)) calc(var(--section-bg-l) + (100% - var(--section-bg-l)) * 0.5);
+  --section-bg-l-600: var(--section-bg-h) calc(var(--section-bg-s)) calc(var(--section-bg-l) + (100% - var(--section-bg-l)) * 0.6);
+  --section-bg-l-700: var(--section-bg-h) calc(var(--section-bg-s)) calc(var(--section-bg-l) + (100% - var(--section-bg-l)) * 0.7);
+  --section-bg-l-800: var(--section-bg-h) calc(var(--section-bg-s)) calc(var(--section-bg-l) + (100% - var(--section-bg-l)) * 0.8);
+  --section-bg-l-900: var(--section-bg-h) calc(var(--section-bg-s)) calc(var(--section-bg-l) + (100% - var(--section-bg-l)) * 0.9);
+  --section-bg-l-1000: var(--section-bg-h) calc(var(--section-bg-s)) calc(var(--section-bg-l) + (100% - var(--section-bg-l)) * 1);
+  --section-two-bg: 0 0% 97%;
+  --background-color: var(--black);
+  /* ================================ Box Shadow Start =============================== */
+  --header-box-shadow: 0px -1px 15px 3px hsl(var(--white) / 0.3);
+  --mobile-box-shadow: 0px -1px 5px 0px hsl(var(--black) / 0.92);
+  --box-shadow: 0px 2px 15px hsl(var(--black) / 0.05);
+  /* ================================ Box Shadow End =============================== */
+  /* ============================== Bootstrap Modifier Start ============================== */
+  /* Primary Color */
+  --primary-h: 238;
+  --primary-s: 100%;
+  --primary-l: 40%;
+  --primary: var(--primary-h) var(--primary-s) var(--primary-l);
+  --primary-d-100: var(--primary-h) var(--primary-s) calc(var(--primary-l) - var(--primary-l) * 0.1);
+  --primary-d-200: var(--primary-h) var(--primary-s) calc(var(--primary-l) - var(--primary-l) * 0.2);
+  --primary-d-300: var(--primary-h) var(--primary-s) calc(var(--primary-l) - var(--primary-l) * 0.3);
+  --primary-d-400: var(--primary-h) var(--primary-s) calc(var(--primary-l) - var(--primary-l) * 0.4);
+  --primary-d-500: var(--primary-h) var(--primary-s) calc(var(--primary-l) - var(--primary-l) * 0.5);
+  --primary-l-100: var(--primary-h) calc(var(--primary-s)) calc(var(--primary-l) + (100% - var(--primary-l)) * 0.1);
+  --primary-l-200: var(--primary-h) calc(var(--primary-s)) calc(var(--primary-l) + (100% - var(--primary-l)) * 0.2);
+  --primary-l-300: var(--primary-h) calc(var(--primary-s)) calc(var(--primary-l) + (100% - var(--primary-l)) * 0.3);
+  --primary-l-400: var(--primary-h) calc(var(--primary-s)) calc(var(--primary-l) + (100% - var(--primary-l)) * 0.4);
+  --primary-l-500: var(--primary-h) calc(var(--primary-s)) calc(var(--primary-l) + (100% - var(--primary-l)) * 0.5);
+  /* Secondary Color */
+  --secondary-h: 208;
+  --secondary-s: 7%;
+  --secondary-l: 46%;
+  --secondary: var(--secondary-h) var(--secondary-s) var(--secondary-l);
+  --secondary-d-100: var(--secondary-h) var(--secondary-s) calc(var(--secondary-l) - var(--secondary-l) * 0.1);
+  --secondary-d-200: var(--secondary-h) var(--secondary-s) calc(var(--secondary-l) - var(--secondary-l) * 0.2);
+  --secondary-d-300: var(--secondary-h) var(--secondary-s) calc(var(--secondary-l) - var(--secondary-l) * 0.3);
+  --secondary-d-400: var(--secondary-h) var(--secondary-s) calc(var(--secondary-l) - var(--secondary-l) * 0.4);
+  --secondary-d-500: var(--secondary-h) var(--secondary-s) calc(var(--secondary-l) - var(--secondary-l) * 0.5);
+  --secondary-l-100: var(--secondary-h) calc(var(--secondary-s)) calc(var(--secondary-l) + (100% - var(--secondary-l)) * 0.1);
+  --secondary-l-200: var(--secondary-h) calc(var(--secondary-s)) calc(var(--secondary-l) + (100% - var(--secondary-l)) * 0.2);
+  --secondary-l-300: var(--secondary-h) calc(var(--secondary-s)) calc(var(--secondary-l) + (100% - var(--secondary-l)) * 0.3);
+  --secondary-l-400: var(--secondary-h) calc(var(--secondary-s)) calc(var(--secondary-l) + (100% - var(--secondary-l)) * 0.4);
+  --secondary-l-500: var(--secondary-h) calc(var(--secondary-s)) calc(var(--secondary-l) + (100% - var(--secondary-l)) * 0.5);
+  /* Success Color */
+  --success-h: 152;
+  --success-s: 69%;
+  --success-l: 31%;
+  --success: var(--success-h) var(--success-s) var(--success-l);
+  --success-d-100: var(--success-h) var(--success-s) calc(var(--success-l) - var(--success-l) * 0.1);
+  --success-d-200: var(--success-h) var(--success-s) calc(var(--success-l) - var(--success-l) * 0.2);
+  --success-d-300: var(--success-h) var(--success-s) calc(var(--success-l) - var(--success-l) * 0.3);
+  --success-d-400: var(--success-h) var(--success-s) calc(var(--success-l) - var(--success-l) * 0.4);
+  --success-d-500: var(--success-h) var(--success-s) calc(var(--success-l) - var(--success-l) * 0.5);
+  --success-l-100: var(--success-h) calc(var(--success-s)) calc(var(--success-l) + (100% - var(--success-l)) * 0.1);
+  --success-l-200: var(--success-h) calc(var(--success-s)) calc(var(--success-l) + (100% - var(--success-l)) * 0.2);
+  --success-l-300: var(--success-h) calc(var(--success-s)) calc(var(--success-l) + (100% - var(--success-l)) * 0.3);
+  --success-l-400: var(--success-h) calc(var(--success-s)) calc(var(--success-l) + (100% - var(--success-l)) * 0.4);
+  --success-l-500: var(--success-h) calc(var(--success-s)) calc(var(--success-l) + (100% - var(--success-l)) * 0.5);
+  /* Danger Color */
+  --danger-h: 354;
+  --danger-s: 70%;
+  --danger-l: 54%;
+  --danger: var(--danger-h) var(--danger-s) var(--danger-l);
+  --danger-d-100: var(--danger-h) var(--danger-s) calc(var(--danger-l) - var(--danger-l) * 0.1);
+  --danger-d-200: var(--danger-h) var(--danger-s) calc(var(--danger-l) - var(--danger-l) * 0.2);
+  --danger-d-300: var(--danger-h) var(--danger-s) calc(var(--danger-l) - var(--danger-l) * 0.3);
+  --danger-d-400: var(--danger-h) var(--danger-s) calc(var(--danger-l) - var(--danger-l) * 0.4);
+  --danger-d-500: var(--danger-h) var(--danger-s) calc(var(--danger-l) - var(--danger-l) * 0.5);
+  --danger-l-100: var(--danger-h) calc(var(--danger-s)) calc(var(--danger-l) + (100% - var(--danger-l)) * 0.1);
+  --danger-l-200: var(--danger-h) calc(var(--danger-s)) calc(var(--danger-l) + (100% - var(--danger-l)) * 0.2);
+  --danger-l-300: var(--danger-h) calc(var(--danger-s)) calc(var(--danger-l) + (100% - var(--danger-l)) * 0.3);
+  --danger-l-400: var(--danger-h) calc(var(--danger-s)) calc(var(--danger-l) + (100% - var(--danger-l)) * 0.4);
+  --danger-l-500: var(--danger-h) calc(var(--danger-s)) calc(var(--danger-l) + (100% - var(--danger-l)) * 0.5);
+  /* Warning Color */
+  --warning-h: 38;
+  --warning-s: 92%;
+  --warning-l: 50%;
+  --warning: var(--warning-h) var(--warning-s) var(--warning-l);
+  --warning-d-100: var(--warning-h) var(--warning-s) calc(var(--warning-l) - var(--warning-l) * 0.1);
+  --warning-d-200: var(--warning-h) var(--warning-s) calc(var(--warning-l) - var(--warning-l) * 0.2);
+  --warning-d-300: var(--warning-h) var(--warning-s) calc(var(--warning-l) - var(--warning-l) * 0.3);
+  --warning-d-400: var(--warning-h) var(--warning-s) calc(var(--warning-l) - var(--warning-l) * 0.4);
+  --warning-d-500: var(--warning-h) var(--warning-s) calc(var(--warning-l) - var(--warning-l) * 0.5);
+  --warning-l-100: var(--warning-h) calc(var(--warning-s)) calc(var(--warning-l) + (100% - var(--warning-l)) * 0.1);
+  --warning-l-200: var(--warning-h) calc(var(--warning-s)) calc(var(--warning-l) + (100% - var(--warning-l)) * 0.2);
+  --warning-l-300: var(--warning-h) calc(var(--warning-s)) calc(var(--warning-l) + (100% - var(--warning-l)) * 0.3);
+  --warning-l-400: var(--warning-h) calc(var(--warning-s)) calc(var(--warning-l) + (100% - var(--warning-l)) * 0.4);
+  --warning-l-500: var(--warning-h) calc(var(--warning-s)) calc(var(--warning-l) + (100% - var(--warning-l)) * 0.5);
+  /* Info Color */
+  --info-h: 200;
+  --info-s: 88%;
+  --info-l: 65%;
+  --info: var(--info-h) var(--info-s) var(--info-l);
+  --info-d-100: var(--info-h) var(--info-s) calc(var(--info-l) - var(--info-l) * 0.1);
+  --info-d-200: var(--info-h) var(--info-s) calc(var(--info-l) - var(--info-l) * 0.2);
+  --info-d-300: var(--info-h) var(--info-s) calc(var(--info-l) - var(--info-l) * 0.3);
+  --info-d-400: var(--info-h) var(--info-s) calc(var(--info-l) - var(--info-l) * 0.4);
+  --info-d-500: var(--info-h) var(--info-s) calc(var(--info-l) - var(--info-l) * 0.5);
+  --info-d-600: var(--info-h) var(--info-s) calc(var(--info-l) - var(--info-l) * 0.6);
+  --info-d-700: var(--info-h) var(--info-s) calc(var(--info-l) - var(--info-l) * 0.7);
+  --info-d-800: var(--info-h) var(--info-s) calc(var(--info-l) - var(--info-l) * 0.8);
+  --info-d-900: var(--info-h) var(--info-s) calc(var(--info-l) - var(--info-l) * 0.9);
+  --info-d-1000: var(--info-h) var(--info-s) calc(var(--info-l) - var(--info-l) * 1);
+  --info-l-100: var(--info-h) calc(var(--info-s)) calc(var(--info-l) + (100% - var(--info-l)) * 0.1);
+  --info-l-200: var(--info-h) calc(var(--info-s)) calc(var(--info-l) + (100% - var(--info-l)) * 0.2);
+  --info-l-300: var(--info-h) calc(var(--info-s)) calc(var(--info-l) + (100% - var(--info-l)) * 0.3);
+  --info-l-400: var(--info-h) calc(var(--info-s)) calc(var(--info-l) + (100% - var(--info-l)) * 0.4);
+  --info-l-500: var(--info-h) calc(var(--info-s)) calc(var(--info-l) + (100% - var(--info-l)) * 0.5);
+  --info-l-600: var(--info-h) calc(var(--info-s)) calc(var(--info-l) + (100% - var(--info-l)) * 0.6);
+  --info-l-700: var(--info-h) calc(var(--info-s)) calc(var(--info-l) + (100% - var(--info-l)) * 0.7);
+  --info-l-800: var(--info-h) calc(var(--info-s)) calc(var(--info-l) + (100% - var(--info-l)) * 0.8);
+  --info-l-900: var(--info-h) calc(var(--info-s)) calc(var(--info-l) + (100% - var(--info-l)) * 0.9);
+  --info-l-1000: var(--info-h) calc(var(--info-s)) calc(var(--info-l) + (100% - var(--info-l)) * 1);
+  /* ============================== Bootstrap Modifier End ============================== */
+  /* ============================== Dark Mood Color Modify Start ============================== */
+  /* ============================== Dark Mood Color Modify End ============================== */
+}
+
+:root [data-theme=dark] {
+  --white: 200 9% 7%;
+  --black: 210 40% 98%;
+}
+
+/* ===================== Font Size For responsive devices End =================== */
+/* ================================= Common Typography Css Start =========================== */
+* {
+  margin: 0;
+  padding: 0;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--body-font);
+  color: hsl(var(--body-color));
+  word-break: break-word;
+  background-color: hsl(var(--body-bg));
+  min-height: 100vh;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  overflow-x: hidden;
+}
+
+
+/* ================================= preload Css Start =========================== */
+.preloader-wrapper {
+  position: fixed;
+  z-index: 999999;
+  background-color: hsl(var(--white));
+  width: 100%;
+  height: 100%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+}
+
+.preloader {
+  position: relative;
+  width: 100%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+}
+
+.wrapper {
+  position: absolute;
+  -webkit-transform: scale(1.5);
+  transform: scale(1.5);
+}
+
+.loader {
+  height: 25px;
+  width: 1px;
+  position: absolute;
+  -webkit-animation: rotate 3.5s linear infinite;
+  animation: rotate 3.5s linear infinite;
+}
+
+.loader .dot {
+  top: 30px;
+  height: 7px;
+  width: 7px;
+  background: var(--base);
+  border-radius: 50%;
+  position: relative;
+}
+
+@-webkit-keyframes rotate {
+  30% {
+    -webkit-transform: rotate(220deg);
+    transform: rotate(220deg);
+  }
+
+  40% {
+    -webkit-transform: rotate(450deg);
+    transform: rotate(450deg);
+    opacity: 1;
+  }
+
+  75% {
+    -webkit-transform: rotate(720deg);
+    transform: rotate(720deg);
+    opacity: 1;
+  }
+
+  76% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 0;
+    -webkit-transform: rotate(0deg);
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes rotate {
+  30% {
+    -webkit-transform: rotate(220deg);
+    transform: rotate(220deg);
+  }
+
+  40% {
+    -webkit-transform: rotate(450deg);
+    transform: rotate(450deg);
+    opacity: 1;
+  }
+
+  75% {
+    -webkit-transform: rotate(720deg);
+    transform: rotate(720deg);
+    opacity: 1;
+  }
+
+  76% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 0;
+    -webkit-transform: rotate(0deg);
+    transform: rotate(0deg);
+  }
+}
+
+.loader:nth-child(1) {
+  -webkit-animation-delay: 0.15s;
+  animation-delay: 0.15s;
+}
+
+.loader:nth-child(2) {
+  -webkit-animation-delay: 0.3s;
+  animation-delay: 0.3s;
+}
+
+.loader:nth-child(3) {
+  -webkit-animation-delay: 0.45s;
+  animation-delay: 0.45s;
+}
+
+.loader:nth-child(4) {
+  -webkit-animation-delay: 0.6s;
+  animation-delay: 0.6s;
+}
+
+.loader:nth-child(5) {
+  -webkit-animation-delay: 0.75s;
+  animation-delay: 0.75s;
+}
+
+.loader:nth-child(6) {
+  -webkit-animation-delay: 1s;
+  animation-delay: 1s;
+}
+
+/* ================================= Widget Home Css =========================== */
+p {
+  font-size: 14px;
+}
+
+.widget-icon {
+  width: 60px;
+  height: 60px;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+}
+
+.chat-widget-content {
+  height: 100dvh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  gap: 16px;
+}
+
+.chat-widget-content>div:not(.chat-footer):first-child {
+  flex: 1 1 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.profile-message-info {
+  background-color: #fff;
+  box-shadow: 0px 2px 8px rgba(99, 99, 99, 0.2);
+  border-radius: 24px;
+  padding: 20px;
+
+}
+
+.profile-message-info img {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+
+.chat-widget-content .profile-message-info-text {
+  background-color: #fff;
+  box-shadow: 0px 1px 4px rgba(0, 0, 0, 0.16);
+  border-radius: 0px 16px 16px 16px;
+  padding: 10px;
+  font-size: 14px;
+  font-weight: 400;
+  color: #000;
+  line-height: 1.4;
+  letter-spacing: 0.2px;
+  margin-left: 5px;
+}
+
+.chat-btn {
+  width: 100%;
+  padding: 8px 20px;
+  border-radius: 16px;
+  transition: 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  font-weight: 600;
+  gap: 8px;
+  border: none;
+  color: var(--widget-text-color);
+  background-color: var(--base);
+}
+
+.chat-btn:hover,
+.chat-btn:focus {
+  filter: brightness(0.95);
+}
+
+.widget-powered {
+  font-size: 12px;
+  font-weight: 400;
+  color: hsl(var(--body-color));
+  margin-bottom: 0;
+  text-align: center;
+}
+
+.widget-powered img {
+  padding-left: 6px;
+  width: 80px;
+}
+
+#back-btn {
+  display: none;
+}
+
+.chat-conversation-page {
+    max-height: 368px;
+    overflow-y: auto;
+    margin-inline: -16px;
+    padding-inline: 16px;
+    padding-bottom: 5px;
+}
+
+.conversation-form {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: transparent;
+  padding: 0px 24px 0px 16px;
+}
+
+.conversation-form form {
+  position: relative;
+  background-color: #fff;
+  border-radius: 10px
+}
+
+.textarea-form {
+  border: none;
+  width: 100%;
+  padding: 10px;
+  resize: none;
+  height: 50px;
+  font-size: 14px;
+  color: #000;
+  box-shadow: none;
+  padding-right: 102px;
+  outline: none;
+  border-top: 1px solid transparent;
+  border-radius: 10px;
+  margin-bottom: 5px;
+  border: 1px solid #181609;
+  background: #fff;
+  line-height: 1;
+}
+
+.textarea-form::placeholder {
+  padding-top: 5px;
+}
+
+.textarea-form:focus {
+  border-color: var(--base);
+}
+
+.conversation-attachment {
+  display: flex;
+  position: absolute;
+  right: 9px;
+  top: 13px;
+  gap: 8px;
+  border-left: 1px solid #C5CBD1;
+  padding-left: 14px;
+}
+
+.conversation-attachment label {
+  cursor: pointer;
+}
+
+.conversation-attachment button {
+  border: none;
+  background-color: transparent;
+}
+
+.inbox-user .profile-message {
+  margin-left: auto;
+}
+
+.profile-message {
+  margin-top: 20px;
+  max-width: 88%;
+}
+
+.profile-message .avatar-profile {
+  --avatar-size: 30px;
+  min-width: var(--avatar-size);
+  height: var(--avatar-size);
+  border-radius: 50%;
+}
+
+.profile-message .profile-message-text {
+  background-color: #F8F8F9;
+  -webkit-box-shadow: 0px 1px 4px rgba(0, 0, 0, 0.16);
+  box-shadow: 0px 1px 4px rgba(0, 0, 0, 0.16);
+  border-radius: 0px 16px 16px 16px;
+  padding: 10px;
+  font-size: 14px;
+  font-weight: 400;
+  color: #000;
+  line-height: 1.4;
+  letter-spacing: 0.2px;
+  position: relative;
+}
+
+.profile-message .profile-message-text .message-time {
+  display: block;
+  font-size: 12px;
+  font-weight: 400;
+  color: #000;
+  margin-top: 8px;
+}
+
+
+.inbox-user .profile-message .avatar-profile,
+.inbox-me .profile-message .avatar-profile {
+  img {
+    --img-wh: 30px;
+    max-width: var(--img-wh);
+    max-height: var(--img-wh);
+    -o-object-fit: cover;
+    object-fit: cover;
+    border-radius: 50%;
+  }
+}
+
+.inbox-user .profile-message .avatar-profile {
+  -webkit-box-ordinal-group: 2;
+  -ms-flex-order: 1;
+  order: 1;
+
+
+}
+
+.inbox-user .profile-message .profile-message-text {
+  border-radius: 16px 0px 16px 16px;
+  background-color: #fff;
+}
+
+.admin__name {
+  color: var(--base);
+  margin-bottom: 5px;
+}
+
+.new-conversatoin_bt {
+  margin: 20px;
+  margin-top: auto;
+  padding-inline: 30px;
+}
+
+.new-conversatoin-btn {
+  border: 1px solid var(--base);
+  padding: 10px;
+  height: 45px;
+  width: 100%;
+  border-radius: 10px;
+  background: none;
+  font-size: 14px;
+  color: var(--base);
+  font-weight: 500;
+
+}
+
+.new-conversatoin-btn:hover {
+  background: var(--base);
+  color: var(--widget-text-color);
+}
+
+.message-submit-btn[disabled] {
+  cursor: unset;
+  opacity: .5;
+}
+
+.chat__home {
+  flex: 1 1 100%;
+}
+
+.chat__home::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 254px;
+  background: -webkit-gradient(linear, left top, left bottom, from(var(--base)), to(transparent));
+  background: linear-gradient(180deg, var(--base) 0%, transparent 100%);
+  z-index: -1;
+}
+
+.chat__home p {
+  font-size: 16px;
+  font-weight: 500;
+  color: #000;
+  line-height: 1.4;
+  letter-spacing: 0.2px;
+}
+
+.chat__home-info {
+  color: var(--widget-text-color) !important;
+}
+
+.new-conversation-form {
+  background-color: #fff;
+  box-shadow: 0px 2px 8px rgba(99, 99, 99, 0.2);
+  border-radius: 15px;
+  padding: 20px;
+  margin-top: 30px;
+}
+
+label {
+  font-size: 14px;
+  font-weight: 400;
+  color: #000;
+}
+
+.new-conversation-form input {
+  box-shadow: none;
+  font-size: 14px;
+  padding: 9px 15px;
+}
+
+.new-conversation-form input:focus,
+.new-conversation-form input::selection {
+  border-color: var(--base);
+  box-shadow: none;
+}
+
+#back-btn {
+  background-color: #fff;
+}
+
+.widget-footer {
+  display: flex;
+  gap: 12px;
+  background: hsl(var(--section-bg));
+  box-shadow: 0px 0px 0px 1px hsl(var(--black));
+  border-radius: 15px;
+  list-style: none;
+  padding: 0;
+  margin-bottom: 0px;
+}
+
+.widget-footer li {
+  width: 100%;
+  list-style: none;
+}
+
+.widget__btn {
+  width: 100%;
+  background: none;
+  border: none;
+  box-shadow: unset;
+  display: grid;
+  gap: 5px;
+  justify-content: center;
+  text-align: center;
+  padding: 12px;
+  transition: all .3s;
+}
+
+.widget__btn:hover {
+  background: rgba(0, 0, 0, 0.05);
+}
+
+.widget__btn svg {
+  margin-inline: auto;
+}
+
+.widget__btn.active {
+  font-weight: 600;
+}
+
+.chat-body {
+  background: rgba(0, 0, 0, 0.05);
+  border-radius: 10px;
+  padding: 10px 20px;
+  margin-top: 30px;
+}
+
+.widget-header-title {
+  font-weight: 400;
+  font-size: 30px;
+  color: var(--widget-text-color);
+  margin-bottom: 23px;
+}
+
+.widget-header-title span {
+  font-weight: 700;
+}
+
+
+.profile-message-image {
+  margin-bottom: 8px;
+}
+
+.profile-message-image img {
+  max-width: 180px;
+  border-radius: 12px;
+}
+
+.inbox-fill-upload-img {
+  --fill-wh: 20px;
+  width: var(--fill-wh);
+  max-height: var(--fill-wh);
+  position: relative;
+  display: none;
+  border-radius: 5px;
+}
+
+.inbox-fill-upload-img.is-visible {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.inbox-fill-upload-img img {
+  width: var(--fill-wh);
+  height: var(--fill-wh);
+  border-radius: inherit;
+}
+
+.inbox-fill-upload-close {
+  color: hsl(var(--danger));
+  position: absolute;
+  right: -5px;
+  top: -9px;
+  cursor: pointer;
+}
+
+.chat-container {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.chat-container:has(.chat-container-empty) {
+  justify-content: center;
+  align-items: center;
+}
+
+.chat-container-empty__title {
+  color: rgba(0, 0, 0, 0.8);
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.chat-container__body {
+  flex: 1 1 100%;
+  overflow-y: auto;
+  max-height: 315px;
+  margin-inline: -16px;
+  padding-inline: 16px;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(0, 0, 0, 0.1) transparent;
+}
+
+.chat-widget-content:has(.chat-footer) .chat-container__body {
+  max-height: 300px;
+}
+
+.chat-widget-content:not(:has(.chat-footer)) .chat-container__body {
+  max-height: 334px;
+}
+
+.chat-container__footer {}
+
+
+.chat-conversation-content {
+  background-color: #fff;
+  border: 1px solid hsl(var(--border-color));
+  box-shadow: 0px 1px 4px rgba(99, 99, 99, 0.15);
+  border-radius: 10px;
+  padding: 10px;
+  position: relative;
+}
+
+.chat-conversation-content:hover {
+  background-color: #f3f3f3;
+  box-shadow: 0px 2px 8px rgba(99, 99, 99, 0.2);
+}
+
+.support-time,
+.support-name {
+  font-size: 12px;
+  color: #000000c5;
+}
+
+.support-message {
+  line-clamp: 1;
+  -webkit-line-clamp: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  margin: 0 !important;
+  color: #000;
+}
+
+.support-message-btn {
+  border: none;
+  background-color: transparent;
+  color: #000;
+  font-size: 16px;
+  padding: 0;
+  margin: 0 !important;
+}
+
+.unseen-count {
+    --live-count-wh: 13px;
+    position: absolute;
+    right: 0;
+    background-color: #dc3848;
+    color: #fff;
+    border-radius: 50%;
+    width: var(--live-count-wh);
+    height: var(--live-count-wh);
+    top: 0px;
+    right: 0px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: calc(var(--live-count-wh) * 0.6);
+    line-height: 100%;
+}
+
+.error-msg {
+    font-size: 0.75rem;
+    margin-top: -4px;
+}
+
+
+/* ================================= Widget Home Css End =========================== */
+
+
+/* ================================= preload Css End ===========================  */
