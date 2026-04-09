@@ -1,7 +1,9 @@
 @extends('Template::layouts.frontend')
 @section('content')
     <section class="pricing-section py-130 bg-img"
-             data-background-image="{{ frontendImage('pricing_plan', $content->background_image ?? '', '1875x1345') }}">
+        data-background-image="{{ frontendImage('pricing_plan', $content->background_image ?? '', '1875x1345') }}">
+
+
         <div class="container">
             @include('Template::partials.plan_header')
             <div class="row pricing-row">

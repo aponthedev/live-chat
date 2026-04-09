@@ -8,7 +8,8 @@
         ->first();
 @endphp
 
-<section class="pricing-section my-130 py-130 bg-img">
+<section class="pricing-section my-130 py-130">
+    <div class="pricing-bg"><img src="{{ asset('assets/images/footer-bg.png') }}" alt="image"></div>
     <div class="container">
         @include('Template::partials.plan_header')
         <div class="row pricing-row">

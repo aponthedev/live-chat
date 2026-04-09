@@ -8977,6 +8977,8 @@ body:has(.pagination) p.small.text-muted {
     z-index: 1;
     border-radius: 48px;
     background-position: center bottom;
+    background-color: hsl(var(--base-two));
+    overflow: hidden;
 
     &:first-child {
         border-radius: 0;
@@ -8987,6 +8989,25 @@ body:has(.pagination) p.small.text-muted {
         }
     }
 }
+
+
+.pricing-bg{
+    position: absolute;
+    left: 0;
+    top: 0;
+    z-index: -1;
+    height: 100%;
+    width: 100%;
+    opacity: 0.05;
+   
+}
+
+.pricing-bg img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
 
 @media screen and (max-width: 991px) {
     .pricing-section {
@@ -9001,18 +9022,7 @@ body:has(.pagination) p.small.text-muted {
     }
 }
 
-.pricing-section::before {
-    content: "";
-    position: absolute;
-    z-index: -1;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    border-radius: 48px;
-    background: -webkit-gradient(linear, left top, left bottom, color-stop(-39.54%, rgba(24, 22, 9, 0)), color-stop(90.58%, #181609));
-    background: linear-gradient(180deg, rgba(24, 22, 9, 0) -39.54%, #181609 90.58%);
-}
+
 
 @media screen and (max-width: 991px) {
     .pricing-section::before {
