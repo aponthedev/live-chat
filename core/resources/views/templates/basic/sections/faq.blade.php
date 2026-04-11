@@ -9,8 +9,8 @@
 
 
 
-    <span class="">
-        <svg class="cta__item__bg faq__bg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 595.28 595.33">
+    <span class="faq__bg-wrap">
+        {{-- <svg class="cta__item__bg faq__bg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 595.28 595.33">
             <g fill="currentColor">
                 <path
                     d="M50.82 141.63a.84.84 0 0 0-1-.67.88.88 0 0 0-.64 1l1.42 6.82h1.71Zm9.55-97.89h.18a.9.9 0 0 0 .64-1L52.31 0H50.6l8.95 43.05a.85.85 0 0 0 .82.69m24.47 85.95a.89.89 0 0 0-.45-1.15.81.81 0 0 0-1.09.47l-7.83 19.82h1.81ZM71.9 11.33a.7.7 0 0 0 .32.07.82.82 0 0 0 .77-.54L77.28 0h-1.81l-4 10.18a.89.89 0 0 0 .43 1.15m31.59 130.98a.91.91 0 0 0-.22-1.22.81.81 0 0 0-1.16.24l-4.85 7.5h2ZM74.92 36.18a.78.78 0 0 0 .47.16.82.82 0 0 0 .69-.39L99.28 0h-2L74.7 35a.91.91 0 0 0 .22 1.18m47.99 107.04a.92.92 0 0 0 0-1.24.81.81 0 0 0-1.19 0c-.32.34-3.22 3.07-7.26 6.85H117c3.24-3.06 5.6-5.29 5.91-5.61M91.32 22.79a.79.79 0 0 0 .62.3.8.8 0 0 0 .56-.22C93.37 22.06 108.36 8.08 117 0h-2.52c-6.77 6.35-16.73 15.64-23.07 21.55a.9.9 0 0 0-.09 1.24M29.34 136.61a.82.82 0 0 0-1-.72.88.88 0 0 0-.69 1l1.89 11.93h1.7Zm4.73-112.74h.14a.89.89 0 0 0 .69-1L31.28 0h-1.7l3.67 23.13a.85.85 0 0 0 .82.74m100.76 7.24a.9.9 0 0 0 .29 1.21.85.85 0 0 0 .43.12.83.83 0 0 0 .72-.43l5.21-9.23v-3.45ZM15.9 143.44a.9.9 0 0 0-.29-1.21.8.8 0 0 0-1.14.31l-3.56 6.29h1.95ZM10.91 0 0 19.34v3.44L12.86 0zM4.12 25.05a.83.83 0 0 0-1.07-.54L0 25.66v1.87l3.61-1.36a.88.88 0 0 0 .51-1.12">
@@ -913,33 +913,36 @@
                     d="M561.5 549.68a.85.85 0 0 1-.8-.6.89.89 0 0 1 .53-1.11l23.33-8.19a.83.83 0 0 1 1.06.56.88.88 0 0 1-.53 1.11l-23.33 8.19a.8.8 0 0 1-.26.04m18.59-75.03h-.21a.88.88 0 0 1-.59-1.08l5.55-21.82a.84.84 0 0 1 1-.62.89.89 0 0 1 .59 1.08L580.9 474a.85.85 0 0 1-.81.65m-3.7 33.9a.87.87 0 0 1-.84-.87l-.37-19.09a.87.87 0 0 1 .82-.9.9.9 0 0 1 .86.87l.37 19.09a.86.86 0 0 1-.82.9Z">
                 </path>
             </g>
-        </svg>
+        </svg> --}}
     </span>
     <div class="container">
-        <div class="section-content text-center mb-80">
-            <div class="section-title">
-                <h2 class="section-title  text--white top-reveal">{{ __($faqContent->heading ?? '') }}</h2>
-                <p class="section-desc top-reveal text--white">
-                    {{ __($faqContent->subheading ?? '') }}
-                </p>
-            </div>
-        </div>
-        <div class="row gy-5 justify-content-center">
-            <div class="col-lg-6">
-                <div class="faq__thumb">
-                    <img src="{{ asset('assets/images/faq.png') }}" alt="">
+        <div class="row gy-4 align-items-start faq-layout">
+            <div class="col-lg-5">
+                <div class="faq-info faq-info__wrap">
+                    <span class="faq-info__badge">@lang('FAQ')</span>
+                    <h2 class="faq-info__title">{{ __($faqContent->heading ?? '') }}</h2>
+                    <p class="faq-info__desc">{{ __($faqContent->subheading ?? '') }}</p>
+
+                    <a class="faq-info__cta" href="{{ url($faqContent->support_button_url ?? '') }}">
+                        <span class="cta-text">{{ __($faqContent->support_button_name ?? 'Need More Help?') }}</span>
+                        <span class="cta-icon" aria-hidden="true">&nearr;</span>
+                    </a>
                 </div>
             </div>
-            <div class="col-lg-6">
-                <div class="accordion custom--accordion" id="accordionFaq">
-                    @foreach ($faqElements->take(3) as $element)
+            <div class="col-lg-7">
+                <div class="accordion faq-accordion faq-accordion--dark" id="accordionFaq">
+                    @foreach ($faqElements->take(5) as $element)
                         <div class="accordion-item">
                             <h2 class="accordion-header" id="heading{{ $loop->index }}">
                                 <button class="accordion-button {{ $loop->first ? '' : 'collapsed' }}" type="button"
                                     data-bs-toggle="collapse" data-bs-target="#collapse{{ $loop->index }}"
                                     aria-expanded="{{ $loop->first ? 'true' : 'false' }}"
                                     aria-controls="collapse{{ $loop->index }}">
-                                    <span>Q.</span> {{ __($element->question ?? '') }}
+                                    {{ __($element->question ?? '') }}
+                                    <span class="faq-acc-icon" aria-hidden="true">
+                                        <i class="fa-solid fa-plus plus"></i>
+                                        <i class="fa-solid fa-minus minus"></i>
+                                    </span>
                                 </button>
                             </h2>
                             <div id="collapse{{ $loop->index }}"
@@ -953,39 +956,6 @@
                             </div>
                         </div>
                     @endforeach
-                </div>
-                <div class="faq-cta top-reveal mt-40">
-                    <div class="faq-cta__text">
-                        <h3 class="mb-2 h5">
-                            {{ __($faqContent->support_heading ?? '') }}
-                        </h3>
-                        <p>{{ __($faqContent->support_subheading ?? '') }}</p>
-                    </div>
-                    <div class="faq-cta__btn">
-                        <div class="support-faq">
-                            <div class="support-faq-icon">
-                                <img src="{{ frontendImage('faq', $faqContent->support_icon ?? '', '40x40') }}"
-                                    alt="@lang('image')">
-                            </div>
-                            <div class="support-faq-text">
-                                <p>{{ __($faqContent->support_email_heading ?? '') }}</p>
-                                <h4 class="mb-0 h6"><a
-                                        href="mailto:{{ __($faqContent->support_email ?? '') }}">{{ __($faqContent->support_email ?? '') }}</a>
-                                </h4>
-                            </div>
-                        </div>
-                        <a href="{{ url($faqContent->support_button_url ?? '') }}" class="btn btn--base">
-                            {{ __($faqContent->support_button_name ?? '') }}
-                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"
-                                xmlns="http://www.w3.org/2000/svg">
-                                <path
-                                    d="M5.59936 5.59961H10.3994M5.59936 8.79961H8.39936M14.3994 7.99961C14.3994 8.91963 14.2052 9.7943 13.8557 10.5849L14.4006 14.399L11.132 13.5818C10.206 14.1026 9.13737 14.3996 7.99936 14.3996C4.46474 14.3996 1.59937 11.5342 1.59937 7.99961C1.59937 4.46499 4.46474 1.59961 7.99936 1.59961C11.534 1.59961 14.3994 4.46499 14.3994 7.99961Z"
-                                    stroke="#181609" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                                </path>
-                            </svg>
-
-                        </a>
-                    </div>
                 </div>
             </div>
         </div>
