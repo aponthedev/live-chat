@@ -5,9 +5,10 @@
 
 <section class="testimonials-section my-130">
     <div class="container">
-
-        @include('Template::sections.counter')
-
+        <div class="section-content text-center">
+            <h2 class="section-title top-reveal pt-2">{{ __($content->heading ?? '') }}</h2>
+            <p class="section-desc top-reveal">{{ __($content->subheading ?? '') }}</p>
+        </div>
         <div class="mt-40 position-relative">
             <div class="row g-4 align-items-center">
                 <div class="col-xl-5 col-lg-6">

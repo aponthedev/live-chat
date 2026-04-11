@@ -1,21 +1,21 @@
 {
     "banner": {
         "builder": true,
-        "no_selection":true,
+        "no_selection": true,
         "name": "Banner Section",
         "content": {
-            "images":{
-                "background_image":{
-                    "size":"1920x1080"
+            "images": {
+                "background_image": {
+                    "size": "1920x1080"
                 },
-                "banner_image":{
-                    "size":"710x655"
+                "banner_image": {
+                    "size": "710x655"
                 },
-                "rating_image":{
-                    "size":"125x30"
+                "rating_image": {
+                    "size": "125x30"
                 },
-                "customer_image":{
-                    "size":"125x40"
+                "customer_image": {
+                    "size": "125x40"
                 }
             },
             "heading": "text",
@@ -28,17 +28,17 @@
         "builder": true,
         "name": "Partner Section",
         "content": {
-            "images":{
-                "background_shape_image":{
-                    "size":"1920x205"
+            "images": {
+                "background_shape_image": {
+                    "size": "1920x205"
                 }
             },
             "heading": "text"
         },
         "element": {
-            "images":{
-                "image":{
-                  "size":"120x25"
+            "images": {
+                "image": {
+                    "size": "120x25"
                 }
             },
             "modal": true
@@ -48,17 +48,17 @@
         "builder": true,
         "name": "Why Choose Us Section",
         "content": {
-            "images":{
-                "image":{
-                  "size":"410x470"
+            "images": {
+                "image": {
+                    "size": "410x470"
                 }
             },
             "heading": "text"
         },
         "element": {
-            "images":{
-                "image":{
-                  "size":"165x165"
+            "images": {
+                "image": {
+                    "size": "165x165"
                 }
             },
             "heading": "text",
@@ -76,9 +76,9 @@
             "button_url": "text"
         },
         "element": {
-            "images":{
-                "image":{
-                  "size":"165x165"
+            "images": {
+                "image": {
+                    "size": "165x165"
                 }
             },
             "step_name": "text",
@@ -95,12 +95,12 @@
             "subheading": "text"
         },
         "element": {
-            "images":{
-                "image":{
-                  "size":"700x640"
+            "images": {
+                "image": {
+                    "size": "700x640"
                 },
-                "icon":{
-                  "size":"65x60"
+                "icon": {
+                    "size": "65x60"
                 }
             },
             "heading": "text",
@@ -113,9 +113,9 @@
         "builder": true,
         "name": "Pricing Plan Section",
         "content": {
-            "images":{
-                "background_image":{
-                  "size":"1875x1345"
+            "images": {
+                "background_image": {
+                    "size": "1875x1345"
                 }
             },
             "heading": "text",
@@ -124,19 +124,19 @@
     },
     "counter": {
         "builder": true,
-        "no_selection":true,
+        "no_selection": true,
         "name": "Counter Section",
         "content": {
             "heading": "text",
             "subheading": "text"
         },
         "element": {
-            "images":{
-                "background_image":{
-                  "size":"700x375"
+            "images": {
+                "background_image": {
+                    "size": "700x375"
                 },
-                "counter_image":{
-                  "size":"200x40"
+                "counter_image": {
+                    "size": "200x40"
                 }
             },
             "title": "text",
@@ -148,13 +148,17 @@
     "testimonial": {
         "builder": true,
         "name": "Testimonial Section",
+        "content": {
+            "heading": "text",
+            "subheading": "text"
+        },
         "element": {
-            "images":{
-                "profile_image":{
-                  "size":"700x640"
+            "images": {
+                "profile_image": {
+                    "size": "700x640"
                 },
-                "logo":{
-                  "size":"225x40"
+                "logo": {
+                    "size": "225x40"
                 }
             },
             "review": "textarea",
@@ -167,12 +171,12 @@
         "builder": true,
         "name": "FAQ Section",
         "content": {
-            "images":{
-                "background_shape_image":{
-                    "size":"1920x295"
+            "images": {
+                "background_shape_image": {
+                    "size": "1920x295"
                 },
-                "support_icon":{
-                    "size":"40x40"
+                "support_icon": {
+                    "size": "40x40"
                 }
             },
             "heading": "text",
@@ -198,22 +202,22 @@
             "subheading": "text"
         },
         "element": {
-            "images":{
-                "image":{
-                    "size":"1300x740",
-                    "thumb":"650x370"
+            "images": {
+                "image": {
+                    "size": "1300x740",
+                    "thumb": "650x370"
                 }
             },
             "title": "text",
-            "slug":"title",
+            "slug": "title",
             "description": "textarea-nic",
             "modal": false,
-            "seo":true
+            "seo": true
         }
     },
     "cta": {
         "builder": true,
-        "no_selection":true,
+        "no_selection": true,
         "name": "Call To Action Section",
         "content": {
             "images": {
@@ -233,7 +237,7 @@
     },
     "subscribe": {
         "builder": true,
-        "no_selection":true,
+        "no_selection": true,
         "name": "Subscribe Section",
         "content": {
             "heading": "text",
@@ -242,15 +246,15 @@
     },
     "policy_pages": {
         "builder": true,
-        "no_selection":true,
+        "no_selection": true,
         "name": "Policy Pages",
-        "hide_builder":true,
+        "hide_builder": true,
         "element": {
             "title": "text",
-            "slug":"title",
+            "slug": "title",
             "details": "textarea-nic",
             "modal": false,
-            "seo":true
+            "seo": true
         }
     },
     "social_icon": {
@@ -269,27 +273,27 @@
         "no_selection": true,
         "name": "Contact Us",
         "content": {
-            "images":{
-                "background_shape_image":{
-                    "size":"1920x725"
+            "images": {
+                "background_shape_image": {
+                    "size": "1920x725"
                 },
-                "top_shape_image":{
-                    "size":"135x135"
+                "top_shape_image": {
+                    "size": "135x135"
                 },
-                "bottom_shape_image":{
-                    "size":"135x135"
+                "bottom_shape_image": {
+                    "size": "135x135"
                 },
-                "form_image":{
-                    "size":"395x615"
+                "form_image": {
+                    "size": "395x615"
                 },
-                "phone_email_section_image":{
-                    "size":"80x80"
+                "phone_email_section_image": {
+                    "size": "80x80"
                 },
-                "map_image":{
-                    "size":"515x240"
+                "map_image": {
+                    "size": "515x240"
                 },
-                "address_section_image":{
-                    "size":"80x80"
+                "address_section_image": {
+                    "size": "80x80"
                 }
             },
             "heading": "text",
@@ -345,21 +349,21 @@
     },
     "register_disable": {
         "builder": true,
-        "no_selection":true,
+        "no_selection": true,
         "name": "Registration Disable",
         "content": {
-            "images":{
+            "images": {
                 "background_shape_image": {
                     "size": "1920x725"
                 },
-                "image":{
-                    "size":"280x280"
+                "image": {
+                    "size": "280x280"
                 }
             },
             "heading": "text",
-            "subheading":"text",
-            "button_name":"text",
-            "button_url":"text"
+            "subheading": "text",
+            "button_name": "text",
+            "button_url": "text"
         }
     },
     "profile_complete": {
