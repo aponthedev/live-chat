@@ -1,5 +1,4 @@
-<div class="pricing-col col-xl-4 col-lg-6 col-md-6 bottom-reveal">
-    <div class="pricing-item" data-monthly="{{ showAmount($plan->monthly_price, currencyFormat: false) }}"
+ {{-- <div class="pricing-item" data-monthly="{{ showAmount($plan->monthly_price, currencyFormat: false) }}"
         data-yearly="{{ showAmount($plan->yearly_price, currencyFormat: false) }}" data-name="{{ __($plan->name) }}"
         data-trial="{{ $plan->free_trial_days }}"
         data-monthly-rewrite-credit="{{ $plan->ai_credit_limit_monthly == -1 ? 'Unlimited' : $plan->ai_credit_limit_monthly }}"
@@ -73,4 +72,63 @@
             </div>
         </div>
 
-    </div>
+    </div> --}}
+
+
+ <div class="pricing-col col-xl-4 col-lg-6 col-md-6 bottom-reveal">
+     <div class="pricing__item">
+         <p class="pricing__item__subtitle">Starter Plan</p>
+         <h3 class="pricing__item__title">$19.00 <span class="fs-16">/ Month</span></h3>
+         <p class="pricing__item__desc">Get started with AI-powered presentations using basic templates and limited
+             projects.</p>
+
+         <a href="#" class="btn btn--base">Subscribe</a>
+
+         <ul class="pricing__item__menu">
+             <li class="pricing__item__list"><i class="fa-regular fa-circle-check"></i>1000 AI credits for lead
+                 generation
+             </li>
+             <li class="pricing__item__list"><i class="fa-regular fa-circle-check"></i>Data available for 10 days</li>
+             <li class="pricing__item__list"><i class="fa-regular fa-circle-check"></i>No daily limit</li>
+             <li class="pricing__item__list"><i class="fa-regular fa-circle-check"></i>Priority processing queue</li>
+         </ul>
+     </div>
+ </div>
+ <div class="pricing-col col-xl-4 col-lg-6 col-md-6 bottom-reveal">
+     <div class="pricing__item">
+         <p class="pricing__item__subtitle">Starter Plan</p>
+         <h3 class="pricing__item__title">$19.00 <span class="fs-16">/ Month</span></h3>
+         <p class="pricing__item__desc">Get started with AI-powered presentations using basic templates and limited
+             projects.</p>
+
+         <a href="#" class="btn btn--base">Subscribe</a>
+
+         <ul class="pricing__item__menu">
+             <li class="pricing__item__list"><i class="fa-regular fa-circle-check"></i>1000 AI credits for lead
+                 generation
+             </li>
+             <li class="pricing__item__list"><i class="fa-regular fa-circle-check"></i>Data available for 10 days</li>
+             <li class="pricing__item__list"><i class="fa-regular fa-circle-check"></i>No daily limit</li>
+             <li class="pricing__item__list"><i class="fa-regular fa-circle-check"></i>Priority processing queue</li>
+         </ul>
+     </div>
+ </div>
+ <div class="pricing-col col-xl-4 col-lg-6 col-md-6 bottom-reveal">
+     <div class="pricing__item">
+         <p class="pricing__item__subtitle">Starter Plan</p>
+         <h3 class="pricing__item__title">$19.00 <span class="fs-16">/ Month</span></h3>
+         <p class="pricing__item__desc">Get started with AI-powered presentations using basic templates and limited
+             projects.</p>
+
+         <a href="#" class="btn btn--base">Subscribe</a>
+
+         <ul class="pricing__item__menu">
+             <li class="pricing__item__list"><i class="fa-regular fa-circle-check"></i>1000 AI credits for lead
+                 generation
+             </li>
+             <li class="pricing__item__list"><i class="fa-regular fa-circle-check"></i>Data available for 10 days</li>
+             <li class="pricing__item__list"><i class="fa-regular fa-circle-check"></i>No daily limit</li>
+             <li class="pricing__item__list"><i class="fa-regular fa-circle-check"></i>Priority processing queue</li>
+         </ul>
+     </div>
+ </div>
