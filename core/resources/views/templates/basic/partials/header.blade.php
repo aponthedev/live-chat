@@ -8,9 +8,12 @@
 <header class="header" id="header" data-direction="top">
     <nav class="navbar navbar-expand-xl">
         <div class="container">
-            <a class="navbar-brand logo-wrapper" href="{{ route('home') }}">
-                <img src="{{ siteLogo('dark') }}" alt="Logo" class="img-fluid">
-            </a>
+            {{-- <a class="navbar-brand logo-wrapper" href="{{ route('home') }}">
+                <img src="{{ asset('logo.png') }}" alt="Logo" class="img-fluid">
+            </a> --}}
+
+            <a href="#" class="navbar-brand logo-wrapper"><img src="{{ asset('assets/images/logo_icon/logo.png') }}"
+                    alt="image"></a>
             <div class="navbar-btns d-flex align-items-center gap-3 order-1">
                 @auth
                     <a href="{{ route('user.home') }}" class="btn btn--base">@lang('Dashboard')</a>
@@ -38,7 +41,7 @@
                 <div class="offcanvas-header">
                     <h5 class="offcanvas-title" id="offcanvasNavbarLabel">
                         <a class="navbar-brand logo-wrapper" href="{{ route('home') }}">
-                            <img src="{{ siteLogo('dark') }}" alt="Logo" class="img-fluid">
+                            <img src="{{ asset('logo.png') }}" alt="Logo" class="img-fluid">
                         </a>
                     </h5>
                     <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
@@ -47,7 +50,8 @@
                     <div class="navbar-nav justify-content-start flex-grow-1">
                         <ul class="navbar-nav nav_list mx-xl-auto">
                             <li class="nav-item">
-                                <a class="nav-link {{ menuActive('home') }}" href="{{ route('home') }}">@lang('Home')</a>
+                                <a class="nav-link {{ menuActive('home') }}"
+                                    href="{{ route('home') }}">@lang('Home')</a>
                             </li>
                             @foreach ($pages as $k => $data)
                                 <li class="nav-item">
@@ -68,11 +72,11 @@
                                 </a>
                             </li>
                             @guest
-                            <li class="nav-item">
-                                <a class="nav-link {{ menuActive('contact') }}" href="{{ route('contact') }}">
-                                    <span class="nav-link__text">@lang('Contact')</span>
-                                </a>
-                            </li>
+                                <li class="nav-item">
+                                    <a class="nav-link {{ menuActive('contact') }}" href="{{ route('contact') }}">
+                                        <span class="nav-link__text">@lang('Contact')</span>
+                                    </a>
+                                </li>
                             @endguest
                         </ul>
                     </div>

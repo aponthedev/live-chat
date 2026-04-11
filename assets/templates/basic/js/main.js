@@ -184,7 +184,7 @@
     testimonialSlider() {
       const contentSwiper = new Swiper(".testimonial-content-slide", {
         slidesPerView: 1,
-        spaceBetween: 24,
+        spaceBetween: 16,
         autoplay: false,
         speed: 1000,
         navigation: {
@@ -447,14 +447,27 @@
     brandSlider() {
       const brandSwiper = new Swiper(".brands-slider", {
         loop: true,
-        spaceBetween: 50,
-        slidesPerView: "auto",
-        centeredSlides: true,
+        spaceBetween: 16,
+        slidesPerView: 5,
+        slidesPerGroup: 1,
+        centeredSlides: false,
         allowTouchMove: false,
+        freeMode: true,
+        freeModeMomentum: false,
+        freeModeSticky: false,
         speed: 6000,
         autoplay: {
           delay: 0,
           disableOnInteraction: false,
+          pauseOnMouseEnter: false,
+          stopOnLastSlide: false,
+        },
+        loopAdditionalSlides: 5,
+        breakpoints: {
+          0: { slidesPerView: 2 },
+          576: { slidesPerView: 3 },
+          768: { slidesPerView: 4 },
+          992: { slidesPerView: 5 },
         },
       });
     },
