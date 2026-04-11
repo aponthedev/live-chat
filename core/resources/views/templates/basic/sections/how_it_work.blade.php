@@ -53,6 +53,10 @@
             <div class="row gy-4 justify-content-center">
                 <div class="col-lg-3 col-sm-6">
                     <div class="how-work-item">
+                        <div class="how-work-item-shape">
+                            <img src="{{asset('assets/images/arrow.png')}}"
+                                alt="img">
+                        </div>
                         <span class="how-work-item__icon">
                             <i class="las la-user-plus"></i> <span class="how-work-item__number">1</span>
                         </span>
@@ -69,6 +73,10 @@
                 </div>
                 <div class="col-lg-3 col-sm-6">
                     <div class="how-work-item">
+                        <div class="how-work-item-shape">
+                            <img src="{{asset('assets/images/arrow.png')}}"
+                                alt="img">
+                        </div>
                         <span class="how-work-item__icon">
                             <i class="las la-paper-plane"></i> <span class="how-work-item__number">2</span>
                         </span>
@@ -86,6 +94,10 @@
                 </div>
                 <div class="col-lg-3 col-sm-6 ">
                     <div class="how-work-item">
+                        <div class="how-work-item-shape">
+                            <img src="{{asset('assets/images/arrow.png')}}"
+                                alt="img">
+                        </div>
                         <span class="how-work-item__icon">
                             <i class="las la-clipboard-list"></i> <span class="how-work-item__number">3</span>
                         </span>

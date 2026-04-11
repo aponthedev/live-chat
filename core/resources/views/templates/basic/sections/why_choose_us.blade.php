@@ -1,36 +1,52 @@
-@php
-    $content = getContent('why_choose_us.content', true)?->data_values ?? null;
-    $elements = getContent('why_choose_us.element')->pluck('data_values') ?? [];
-@endphp
-
-<section class="businesses-section my-130">
+<section class="businesses-section  my-130">
     <div class="container">
-        <div class="text-center mb-80">
-            <h2 class="section-title top-reveal">{{ __($content->heading ?? '') }}</h2>
+
+        <div class="row">
+
+            <div class="col-12">
+                <div class="section-content text-center mb-80">
+                    <h2 class="section-title top-reveal pt-2">Built for Fast, Friendly Support</h2>
+                    <p class="section-desc top-reveal">Built for Fast, Friendly Support</p>
+                </div>
+            </div>
+
         </div>
-        <div class="row businesses-row">
-            {{-- <div class="businesses-col col-xl-4 col-lg-6">
-                <div class="businesses-item right-reveal">
-                    <figure class="businesses-img">
-                        <img src="{{ frontendImage('why_choose_us', $content->image ?? '', '410x470') }}"
-                            alt="@lang('image')">
-                    </figure>
+        {{-- <div class="text-center mb-60">
+            <span class="section-eyebrow">Why Choose Us</span>
+            <h2 class="section-title top-reveal">Built for Fast, Friendly Support</h2>
+            <p class="section-desc">Built for Fast, Friendly Support</p>
+        </div> --}}
+
+        <div class="row g-4">
+            <div class="col-lg-6">
+                <div class="business-card">
+                    <div class="business-card__icon"><i class="las la-bolt"></i></div>
+                    <h3 class="business-card__title">Lightning Response</h3>
+                    <p class="business-card__desc">Reply in seconds with smart routing and one‑tap canned responses.</p>
                 </div>
-            </div> --}}
-            @foreach ($elements as $element)
-                <div class="businesses-col {{ 'col-xl-6 col-lg-6 col-md-6' }}">
-                    <div class="businesses-item {{ $loop->first ? 'left-reveal' : 'bottom-reveal' }}">
-                        <div>
-                            <figure class="businesses-icon">
-                                <img src="{{ frontendImage('why_choose_us', $element->image ?? '', '165x165') }}"
-                                    alt="@lang('image')">
-                            </figure>
-                            <h3 class="businesses-title">{{ __($element->heading ?? '') }}</h3>
-                            <p class="businesses-desc">{{ __($element->subheading ?? '') }}</p>
-                        </div>
-                    </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="business-card">
+                    <div class="business-card__icon"><i class="las la-shield-alt"></i></div>
+                    <h3 class="business-card__title">Secure by Design</h3>
+                    <p class="business-card__desc">Role‑based access and audit logs keep every conversation protected.
+                    </p>
                 </div>
-            @endforeach
+            </div>
+            <div class="col-lg-6">
+                <div class="business-card">
+                    <div class="business-card__icon"><i class="las la-chart-line"></i></div>
+                    <h3 class="business-card__title">Actionable Analytics</h3>
+                    <p class="business-card__desc">Track resolution time, satisfaction, and peak hours in real‑time.</p>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="business-card">
+                    <div class="business-card__icon"><i class="las la-users"></i></div>
+                    <h3 class="business-card__title">Team Collaboration</h3>
+                    <p class="business-card__desc">Assign, tag, and co‑browse with agents to solve issues faster.</p>
+                </div>
+            </div>
         </div>
     </div>
 </section>

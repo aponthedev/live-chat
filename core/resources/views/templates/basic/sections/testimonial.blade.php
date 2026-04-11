@@ -10,7 +10,7 @@
             <p class="section-desc top-reveal">{{ __($content->subheading ?? '') }}</p>
         </div>
         <div class="mt-40 position-relative">
-            <div class="row g-4 align-items-center">
+            <div class="row g-4 ">
                 <div class="col-xl-5 col-lg-6">
                     <div class="testimonial-card testimonial-card--modern testimonial-card--image">
                         <div class="testimonial-image-slide swiper h-100">
