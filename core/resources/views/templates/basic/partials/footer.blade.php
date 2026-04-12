@@ -117,8 +117,6 @@
 
 <footer class="footer">
     <div class="footer__bg"><img src="{{ asset('assets/images/footer-bg.png') }}" alt="image"></div>
-    <div class="footer__img1"><img src="{{ asset('assets/images/chat-icon (1).png') }}" alt="image"></div>
-    <div class="footer__img2"><img src="{{ asset('assets/images/chat-icon (1).png') }}" alt="image"></div>
     <div class="container">
         <div class="footer__wrap">
             <div class="row">
@@ -130,17 +128,7 @@
                         <p class="footer__desc">"Perfect for small teams and early stage websites getting started with
                             ViserChat."</p>
 
-                        <div class="newsletter">
-                            <h6 class="newsletter__title">Subscribe to our newsletter</h6>
-                            <div class="subscribe__form">
 
-                                <input type="text" class="form-control form--control subscribe__form__input"
-                                    placeholder="Enter your email address">
-                                <button class="btn btn--base subscribe__btn">Subscribe</button>
-                            </div>
-
-                            <p class="newsletter__bottom">Get the latest news about ViserChat updates and discounts</p>
-                        </div>
                     </div>
                 </div>
 
@@ -188,6 +176,7 @@
                 </div>
             </div>
         </div>
+        <p class="footer__bottom">© 2026 Your Company Name. All rights reserved.</p>
 
     </div>
 </footer>

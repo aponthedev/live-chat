@@ -9083,7 +9083,7 @@ body:has(.pagination) p.small.text-muted {
 
 .business-card{
     background: hsl(var(--white));
-    border: 1px solid hsl(var(--white) / 0.08);
+    border: 1px solid hsl(var(--black) / 0.08);
     border-radius: 20px;
     padding: 24px;
     height: 100%;
@@ -13853,10 +13853,10 @@ opacity: 0.01;
 .cta__item{
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    justify-content: center;
     gap: 40px;
     padding: 32px;
-    background: linear-gradient(135deg, hsl(var(--base)) 0%, hsl(var(--base-d-200)) 60%, #16c964 100%);
+   background-color: hsl(var(--base));
     border-radius: 26px;
     border: 1px solid hsl(var(--base) / 0.6);
     backdrop-filter: blur(4px);
@@ -13877,7 +13877,7 @@ opacity: 0.01;
 }
 
 .cta__item__content{
-    max-width: 560px;
+       max-width: 700px;
 }
 
 .cta__item__title{
@@ -13888,18 +13888,23 @@ opacity: 0.01;
     color: hsl(var(--white));
 }
 
-.cta__item__btn{
+.cta__item__desc{
+    color: hsl(var(--white) / 0.8);
     margin-bottom: 24px;
+}
+
+.cta__item__btn{
+  
     padding: 14px 24px;
-    border: none !important;
+   
     background: #ffffff !important;
     color: #0f1a12 !important;
-    border-radius: 999px;
+   border: none !important;
     font-weight: 600;
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    box-shadow: 0 12px 26px rgba(0,0,0,0.2);
+   
    
 }
 .cta__item__btn:hover{ 
@@ -13908,6 +13913,9 @@ opacity: 0.01;
 
 .cta__list__icon{
     color: #0f1a12;
+}
+.cta__form .form--control{
+    min-width:370px;
 }
 
 .cta__list li{
@@ -13922,7 +13930,7 @@ opacity: 0.01;
 
 .cta__thumb{
     max-width: 380px;
-    filter: drop-shadow(0 20px 50px rgba(0,0,0,0.35));
+   
 }
 
 .cta__thumb img{
@@ -13955,6 +13963,17 @@ opacity: 0.01;
     .cta__item__title{
         font-size: 28px;
     }
+}
+
+.footer__wrap{
+    border-bottom: 1px solid hsl(var(--white) / 0.5);
+    padding-bottom: 30px;
+    margin-bottom: 24px;
+}
+
+.footer__bottom{
+    text-align: center;
+    color: hsl(var(--white));
 }
 /* cta */
 
